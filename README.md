@@ -115,3 +115,22 @@ up magazine reloads (ALICE webbing, chest rig) but no ammo strap failed with
   bonuses are unchanged.
 - Same idea as *Reload Those Weapons Again* by Marz (Workshop 3837229266,
   `ReloadBackAgain`); do not enable both, either one is enough.
+
+## Unplugging fridges and freezers
+
+Right-click a fridge or freezer: **Unplug Fridge** / **Plug In Fridge**. An
+unplugged one draws no generator fuel or grid power and keeps nothing cold;
+the loot panel shows it as *Fridge (Unplugged)*. **Auto-Unplug** (a checkbox)
+switches it off whenever it is empty and back on when something is put in.
+
+- The plug state is the container type: `fridge` <-> `fridgeoff`,
+  `freezer` <-> `freezeroff`. It is saved with the world. `IsFridge` is cleared
+  on vanilla fridge tiles at boot, otherwise a `fridgeoff` would still cool.
+- In MP the server decides: the player must be within 3 tiles and allowed to
+  loot in the safehouse. Multi-tile units toggle as a whole.
+- Glass-door display coolers also lose their light and glow while unplugged.
+- **Before removing Delirium Fix, plug everything back in**: without it an
+  unplugged fridge stays a dead container forever.
+- Same idea as *Nick's Turn Off Fridges* by Nick (Workshop 3778868211,
+  `NicksTurnOffFridges`), rewritten; do not enable both. Files:
+  `lua/*/FridgePatch/`.

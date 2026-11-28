@@ -100,3 +100,18 @@ learned song in it, hundreds of tables, so the buffer overflowed
   still overflow, empty them first.
 - `lua/shared/CorpsePatch/DF_CorpseModData.lua`, wrappers of
   `ISGrabCorpseAction.new` and `ISDropCorpseIntoContainer.new`/`complete`.
+
+## Vanilla 42.22: reload error with webbing or a chest rig
+
+Reloading or racking a shotgun or a revolver while wearing an item that speeds
+up magazine reloads (ALICE webbing, chest rig) but no ammo strap failed with
+`attempted index: getClothingItemName of non-table: null` in
+`ISReloadWeaponAction.setReloadSpeed`, and the action was cancelled.
+
+- `lua/shared/ReloadPatch/DF_ReloadSpeed.lua` replaces
+  `ISReloadWeaponAction.setReloadSpeed` with the vanilla 42.22 logic plus a nil
+  check for the ammo strap and a `HandWeapon` check before
+  `getMagazineType()` (the item in hand can be a magazine). Reload speed
+  bonuses are unchanged.
+- Same idea as *Reload Those Weapons Again* by Marz (Workshop 3837229266,
+  `ReloadBackAgain`); do not enable both, either one is enough.

@@ -118,10 +118,11 @@ up magazine reloads (ALICE webbing, chest rig) but no ammo strap failed with
 
 ## Unplugging fridges and freezers
 
-Right-click a fridge or freezer: **Unplug Fridge** / **Plug In Fridge**. An
-unplugged one draws no generator fuel or grid power and keeps nothing cold;
-the loot panel shows it as *Fridge (Unplugged)*. **Auto-Unplug** (a checkbox)
-switches it off whenever it is empty and back on when something is put in.
+Open a fridge or freezer: two buttons under the container in the loot window,
+like the stove's. **Turn off** / **Turn on** - an unplugged one draws no
+generator fuel or grid power and keeps nothing cold; the loot panel shows it
+as *Fridge (Unplugged)*. **Auto-off: on/off** - switches it off whenever it is
+empty and back on when something is put in. No right-click menu entries.
 
 - The plug state is the container type: `fridge` <-> `fridgeoff`,
   `freezer` <-> `freezeroff`. It is saved with the world. `IsFridge` is cleared

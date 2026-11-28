@@ -1,9 +1,0 @@
-{
-    "ContextMenu_DelFix_FridgeUnplug": "Вимкнути холодильник",
-    "ContextMenu_DelFix_FridgePlugIn": "Увімкнути холодильник",
-    "ContextMenu_DelFix_FreezerUnplug": "Вимкнути морозильник",
-    "ContextMenu_DelFix_FreezerPlugIn": "Увімкнути морозильник",
-    "ContextMenu_DelFix_FridgeAuto": "Автовимкнення холодильника",
-    "ContextMenu_DelFix_FreezerAuto": "Автовимкнення морозильника",
-    "ContextMenu_DelFix_FridgeAuto_Tip": "Вимикається сам, коли порожній, і вмикається, коли в нього щось кладуть. Вимкнений не витрачає пальне генератора і не охолоджує їжу."
-}

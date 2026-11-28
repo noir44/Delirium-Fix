@@ -1,9 +1,0 @@
-{
-    "ContextMenu_DelFix_FridgeUnplug": "Unplug Fridge",
-    "ContextMenu_DelFix_FridgePlugIn": "Plug In Fridge",
-    "ContextMenu_DelFix_FreezerUnplug": "Unplug Freezer",
-    "ContextMenu_DelFix_FreezerPlugIn": "Plug In Freezer",
-    "ContextMenu_DelFix_FridgeAuto": "Auto-Unplug Fridge",
-    "ContextMenu_DelFix_FreezerAuto": "Auto-Unplug Freezer",
-    "ContextMenu_DelFix_FridgeAuto_Tip": "Unplugs itself when empty and plugs back in when something is put inside. An unplugged fridge uses no generator fuel and does not keep food cold."
-}

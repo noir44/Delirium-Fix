@@ -1,4 +1,7 @@
 {
     "IGUI_ContainerTitle_fridgeoff": "Fridge (Unplugged)",
-    "IGUI_ContainerTitle_freezeroff": "Freezer (Unplugged)"
+    "IGUI_ContainerTitle_freezeroff": "Freezer (Unplugged)",
+    "IGUI_DelFix_FridgeAutoOn": "Auto-off: on",
+    "IGUI_DelFix_FridgeAutoOff": "Auto-off: off",
+    "IGUI_DelFix_FridgeAuto_Tip": "Turns itself off when empty and back on when something is put inside. A switched-off fridge uses no generator fuel and does not keep food cold."
 }

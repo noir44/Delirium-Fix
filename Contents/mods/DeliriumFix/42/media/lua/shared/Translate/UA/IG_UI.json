@@ -1,4 +1,7 @@
 {
     "IGUI_ContainerTitle_fridgeoff": "Холодильник (вимкнено)",
-    "IGUI_ContainerTitle_freezeroff": "Морозильник (вимкнено)"
+    "IGUI_ContainerTitle_freezeroff": "Морозильник (вимкнено)",
+    "IGUI_DelFix_FridgeAutoOn": "Автовимкнення: увімк",
+    "IGUI_DelFix_FridgeAutoOff": "Автовимкнення: вимк",
+    "IGUI_DelFix_FridgeAuto_Tip": "Вимикається сам, коли порожній, і вмикається, коли в нього щось кладуть. Вимкнений не витрачає пальне генератора і не охолоджує їжу."
 }

@@ -135,3 +135,23 @@ empty and back on when something is put in. No right-click menu entries.
 - Same idea as *Nick's Turn Off Fridges* by Nick (Workshop 3778868211,
   `NicksTurnOffFridges`), rewritten; do not enable both. Files:
   `lua/*/FridgePatch/`.
+
+## Milk (formerly Delirium Milk)
+
+Merged from the separate mod *Delirium Milk* (`DelMilk`). Sandbox option
+names (`DelMilk.*`, now on the Delirium Fix page), the sour milk fluid
+(`DelSourMilk`) and the state kept on animals and containers are unchanged,
+so existing settings and stored milk carry over. **Remove `DelMilk` from
+`Mods=`**: while it is enabled, the milk part of Delirium Fix stays off.
+
+- Cows dry off `LactationDays` (300) game days after calving instead of giving
+  milk all year; the udder is capped at `UdderCapPercent` (100) of its genetic
+  maximum, so an unmilked cow is never hurt.
+- Cow, sheep and animal milk in any container turns into sour milk after
+  `SpoilDays` (10) game days, slower in a powered fridge or freezer
+  (`FridgePercent`, `FreezerPercent`). Checked around online players within
+  `ScanRadius` tiles.
+- Fixed on the move: milk in a bottle or bucket lying in the world (placed or
+  dropped) now sours too. The world object takes the fluid over from the item,
+  and the old code only looked at the item.
+- `lua/server/MilkPatch/DF_Milk.lua`, `scripts/DelMilk_fluids.txt`.

@@ -19,3 +19,69 @@ option DelFix.FarmingRotTimeMultiplier
 	page = DelFix,
 	translation = DelFix_FarmingRotTimeMultiplier,
 }
+
+option DelMilk.LactationDays
+{
+	type = integer,
+	min = 0,
+	max = 10000,
+	default = 300,
+
+	page = DelFix,
+	translation = DelMilk_LactationDays,
+}
+
+option DelMilk.UdderCapPercent
+{
+	type = integer,
+	min = 10,
+	max = 115,
+	default = 100,
+
+	page = DelFix,
+	translation = DelMilk_UdderCapPercent,
+}
+
+option DelMilk.SpoilDays
+{
+	type = double,
+	min = 0,
+	max = 365,
+	default = 10,
+
+	page = DelFix,
+	translation = DelMilk_SpoilDays,
+}
+
+option DelMilk.FridgePercent
+{
+	type = integer,
+	min = 0,
+	max = 100,
+	default = 25,
+
+	page = DelFix,
+	translation = DelMilk_FridgePercent,
+}
+
+option DelMilk.FreezerPercent
+{
+	type = integer,
+	min = 0,
+	max = 100,
+	default = 5,
+
+	page = DelFix,
+	translation = DelMilk_FreezerPercent,
+}
+
+option DelMilk.ScanRadius
+{
+	type = integer,
+	min = 10,
+	max = 100,
+	default = 40,
+
+	page = DelFix,
+	translation = DelMilk_ScanRadius,
+}

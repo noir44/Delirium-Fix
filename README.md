@@ -156,3 +156,10 @@ so existing settings and stored milk carry over. **Remove `DelMilk` from
   dropped) now sours too. The world object takes the fluid over from the item,
   and the old code only looked at the item.
 - `lua/server/MilkPatch/DF_Milk.lua`, `scripts/DelMilk_fluids.txt`.
+
+## Heavy chain into links
+
+Recipe *Saw Chain into Links* (Metalworking): a heavy chain and a metal saw
+give 2 heavy chain links. Vanilla has no way to get links except foraging
+(rare artifact), and Lifestyle inventions use them as a metalwork part.
+`scripts/DF_ChainRecipes.txt`, modelled on vanilla *Saw Bar*.

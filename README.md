@@ -75,8 +75,9 @@ gardens rot while their owners are offline.
 Own songs on cassettes for the jukebox. Nothing of True Music is copied or
 changed; icons and the world model are the jukebox mod's own.
 
-- `Kukhari z sokyroiu` — `DelFix.CassetteKukhariZSokyroyu`. Not spawned in the
-  world, given by admins.
+- `Kukhari z sokyroiu` — `DelFix.CassetteKukhariZSokyroyu`.
+- `Ipkees` — `DelFix.CassetteIpkees`.
+- Not spawned in the world, given by admins.
 - Adding a song: `.ogg` in `media/sound/DelFixMusic/`, a `sound` and an `item`
   with the same name in `scripts/DF_TrueMusic.txt`, a `GlobalMusic` line in
   `lua/shared/TrueMusicPatch/DF_TrueMusicTracks.lua`, the name in

@@ -33,4 +33,26 @@ module DelFix
 		CanSpawn		=	false,
 		WorldStaticModel	=	Tsarcraft.TCTape1,
 	}
+
+	sound CassetteIpkees
+	{
+		category = True Music,
+		master = Ambient,
+		clip
+		{
+			file = media/sound/DelFixMusic/Ipkees.ogg,
+			distanceMax = 85,
+		}
+	}
+
+	item CassetteIpkees
+	{
+		ItemType		=	base:normal,
+		DisplayName		=	Cassette: Ipkees,
+		DisplayCategory	=	Entertainment,
+		Weight			=	0.02,
+		Icon			=	TCTape2,
+		CanSpawn		=	false,
+		WorldStaticModel	=	Tsarcraft.TCTape2,
+	}
 }

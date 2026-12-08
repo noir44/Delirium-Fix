@@ -163,3 +163,30 @@ Recipe *Saw Chain into Links* (Metalworking): a heavy chain and a metal saw
 give 2 heavy chain links. Vanilla has no way to get links except foraging
 (rare artifact), and Lifestyle inventions use them as a metalwork part.
 `scripts/DF_ChainRecipes.txt`, modelled on vanilla *Saw Bar*.
+
+## Sapph's Cooking (`SapphCooking_B42`, Workshop 3409143790), optional
+
+Players reported items being duplicated while cooking.
+
+- The engine never uses up a fluid container (bowl, jar, bucket, saucepan, wok)
+  that is a plain recipe input: `CraftRecipeData.processDestroyAndUsedItems`
+  skips non-`ItemCount` inputs with a `FluidContainer`. Twelve Sapph recipes
+  take the empty container that way, so it stayed and the filled one was made
+  too.
+- Sapph's `SapphCreatePrep` (and `Cooked`, `Three`) removed every consumed fluid
+  container from the main inventory by hand, on the server only: not from bags
+  or counters (dupe), with no message to the client (ghost item), and also the
+  bottle a recipe only pours milk or water from.
+- Fix: those three functions are replaced with the same food sums plus, for the
+  twelve recipes only, removal of the item used for the container input, from
+  wherever it lies, synced to clients. *Make Bowl of Jello* had no OnCreate; it
+  gets one. *Blend Pesto* and *Blend Pesto2* now take an empty bowl, since the
+  pesto bowl gives one back.
+- `SapphBrewCoffee` and `SapphCottonCandy` now send the item they add to the
+  client (before, it appeared only after relogging).
+
+The recipes are not copied: a `craftRecipe` block with an existing name does
+not replace the recipe, it adds its inputs to it, and a duplicated input stops
+the server from starting. `scripts/DF_SapphCooking_recipes.txt` only adds the
+Jello OnCreate and the pesto bowl; the rest is
+`lua/server/SapphCookingPatch/DF_SapphCooking.lua`.

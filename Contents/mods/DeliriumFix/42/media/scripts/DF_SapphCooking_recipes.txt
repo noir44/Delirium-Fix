@@ -1,0 +1,37 @@
+/*
+    Delirium-Fix: Sapph's Cooking (SapphCooking_B42, Workshop 3409143790).
+
+    NOT copies of the recipes. A craftRecipe block with the name of an existing
+    one does not replace it: CraftRecipe.Load sets only the keys the block has
+    and adds the block's inputs to the recipe's (CraftRecipe has no reset()).
+    These blocks use that to add one thing each; repeating an input of the
+    original stops the server from starting.
+
+    - MakeBowlofJello gets an OnCreate (it had none) that removes the bowl the
+      engine does not use up (lua/server/SapphCookingPatch/DF_SapphCooking.lua).
+    - Blend Pesto / Blend Pesto2 made a pesto bowl (it gives a bowl back when
+      used up) without taking one: they now take an empty bowl.
+*/
+module Base
+{
+    craftRecipe SapphCooking MakeBowlofJello
+    {
+        OnCreate = DF_SapphJelloOnCreate,
+    }
+
+    craftRecipe SapphCooking Blend Pesto
+    {
+        inputs
+        {
+            item 1 [Base.Bowl] mode:destroy flags[IsEmpty],
+        }
+    }
+
+    craftRecipe SapphCooking Blend Pesto2
+    {
+        inputs
+        {
+            item 1 [Base.Bowl] mode:destroy flags[IsEmpty],
+        }
+    }
+}

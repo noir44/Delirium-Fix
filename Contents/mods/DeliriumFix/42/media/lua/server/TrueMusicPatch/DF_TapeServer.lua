@@ -49,9 +49,7 @@ local function resolve(player, args)
         return {
             deviceType = "InventoryItem", device = radio,
             write = function(tape, on)
-                local md = radio:getModData()
-                md[T.KEY_TAPE] = tape
-                md[T.KEY_ON] = on or nil
+                T.writeState(radio:getModData(), tape, on, false, false)
             end,
             sync = function()
                 if isServer() then syncItemModData(player, radio) end
@@ -67,16 +65,12 @@ local function resolve(player, args)
         return {
             deviceType = "IsoObject", device = obj,
             write = function(tape, on)
-                -- The mirror keeps false for "empty", see DF_Tape.lua.
-                local md = obj:getModData()
-                md[T.KEY_TAPE] = tape or false
-                md[T.KEY_ON] = on or false
+                -- The mirror keeps false for "empty"; a radio standing as
+                -- furniture (no RadioItemID) also gets movableData, see DF_Tape.lua.
+                local furniture = obj:getModData().RadioItemID == nil
+                T.writeState(obj:getModData(), tape, on, true, furniture)
                 local item = T.linkedWorldItem(obj)
-                if item then
-                    local imd = item:getModData()
-                    imd[T.KEY_TAPE] = tape
-                    imd[T.KEY_ON] = on or nil
-                end
+                if item then T.writeState(item:getModData(), tape, on, false, false) end
             end,
             sync = function()
                 if isServer() then obj:transmitModData() end
@@ -94,9 +88,7 @@ local function resolve(player, args)
         return {
             deviceType = "VehiclePart", device = part,
             write = function(tape, on)
-                local md = part:getModData()
-                md[T.KEY_TAPE] = tape
-                md[T.KEY_ON] = on or nil
+                T.writeState(part:getModData(), tape, on, false, false)
             end,
             sync = function()
                 if isServer() then vehicle:transmitPartModData(part) end

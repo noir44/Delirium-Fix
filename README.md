@@ -92,14 +92,17 @@ Now a radio with the vanilla media slot (the Premium Technologies radio,
 `Base.RadioRed`) also plays them, in the hands, on the back or on the floor,
 and so does a car radio when it is that radio. Vanilla puts it into about
 half of the cars and always into Modern/Luxury models; other cars get a deck
-by swapping the radio with a screwdriver. The CD player and TVs take no tapes.
+by swapping the radio with a screwdriver. The heavy Premium Technologies ham
+radio (`Base.HamRadio1`) plays them too: standing in a room or installed in a
+car with a ham radio slot, vanilla or modded; the military and makeshift ham
+radios do not. The CD player and TVs take no tapes.
 
 - The radio window has a "Cassette" section under "Media": Insert/Eject and
   Play/Stop; a cassette can also be dragged onto the slot.
 - It plays while the radio is on (batteries or car power, as vanilla) and
   loops. Volume is the radio's volume, heard up to about 20 tiles; the
   radio's own static is muted meanwhile.
-- A portable radio keeps its cassette when picked up or dropped. In a car the
+- A radio keeps its cassette when picked up, dropped or moved as furniture. In a car the
   cassette belongs to the car, not to the radio: after a radio swap it is
   still there and can be ejected (played again once a deck radio is back).
 - Rewritten for this server, nothing copied from True Music.

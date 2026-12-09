@@ -3,5 +3,10 @@
     "IGUI_ContainerTitle_freezeroff": "Freezer (Unplugged)",
     "IGUI_DelFix_FridgeAutoOn": "Auto-off: on",
     "IGUI_DelFix_FridgeAutoOff": "Auto-off: off",
-    "IGUI_DelFix_FridgeAuto_Tip": "Turns itself off when empty and back on when something is put inside. A switched-off fridge uses no generator fuel and does not keep food cold."
+    "IGUI_DelFix_FridgeAuto_Tip": "Turns itself off when empty and back on when something is put inside. A switched-off fridge uses no generator fuel and does not keep food cold.",
+    "IGUI_DelFix_Tape": "Cassette",
+    "IGUI_DelFix_TapeInsert": "Insert",
+    "IGUI_DelFix_TapeEject": "Eject",
+    "IGUI_DelFix_TapeDrag": "Drag a cassette here. Right click takes it out.",
+    "IGUI_DelFix_TapeNone": "- NO CASSETTE -"
 }

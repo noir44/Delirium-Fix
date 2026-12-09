@@ -3,5 +3,10 @@
     "IGUI_ContainerTitle_freezeroff": "Морозильник (отключён)",
     "IGUI_DelFix_FridgeAutoOn": "Автоотключение: вкл",
     "IGUI_DelFix_FridgeAutoOff": "Автоотключение: выкл",
-    "IGUI_DelFix_FridgeAuto_Tip": "Выключается сам, когда пуст, и включается, когда в него что-то кладут. Выключенный не тратит топливо генератора и не охлаждает еду."
+    "IGUI_DelFix_FridgeAuto_Tip": "Выключается сам, когда пуст, и включается, когда в него что-то кладут. Выключенный не тратит топливо генератора и не охлаждает еду.",
+    "IGUI_DelFix_Tape": "Кассета",
+    "IGUI_DelFix_TapeInsert": "Вставить",
+    "IGUI_DelFix_TapeEject": "Извлечь",
+    "IGUI_DelFix_TapeDrag": "Перетащите сюда кассету. Правый клик — достать.",
+    "IGUI_DelFix_TapeNone": "- НЕТ КАССЕТЫ -"
 }

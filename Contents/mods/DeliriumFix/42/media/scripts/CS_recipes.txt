@@ -1,16 +1,15 @@
 module Base
 {
-    // Delirium-Fix: Common Sense's CleanBandageWithAlcohol with the fluid renamed.
-    // B42.14+ has no "Alcohol" fluid (now RubbingAlcohol, see vanilla DisinfectRag);
-    // the unknown fluid stopped the server from loading the world.
-    // CutSheetWithClothes from the original file lives on as CSP_CutClothingToSheet.
+    /* Delirium-Fix: Common Sense's CleanBandageWithAlcohol with the fluid renamed.
+       B42.14+ has no "Alcohol" fluid (now RubbingAlcohol, see vanilla DisinfectRag);
+       the unknown fluid stopped the server from loading the world.
+       CutSheetWithClothes from the original file lives on as CSP_CutClothingToSheet. */
 	craftRecipe CleanBandageWithAlcohol
 	{
         timedAction = ScrubClothWithSoap,
 		Time = 40,
 		Tags = InHandCraft;Health,
         category = Medical,
-        MetaRecipe = CleanBandage,
 		inputs
 		{
 			item 1 [Base.BandageDirty;Base.DenimStripsDirty;Base.LeatherStripsDirty;Base.RippedSheetsDirty] mode:destroy mappers[ragType],

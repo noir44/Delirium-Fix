@@ -1,9 +1,9 @@
 module Base
 {
-    // Delirium-Fix: cut a heavy chain into two heavy chain links.
-    // Vanilla has no source of Base.HeavyChainLink except foraging artifacts
-    // (~1 in 16 000 finds); Lifestyle inventions use it as a metalwork part.
-    // Modelled on vanilla SawBarIntoHalves (recipes_blacksmith_bar.txt).
+    /* Delirium-Fix: cut a heavy chain into two heavy chain links.
+       Vanilla has no source of Base.HeavyChainLink except foraging artifacts
+       (~1 in 16 000 finds); Lifestyle inventions use it as a metalwork part.
+       Modelled on vanilla SawBarIntoHalves (recipes_blacksmith_bar.txt). */
     craftRecipe DF_SawHeavyChainIntoLinks
     {
         time = 230,

@@ -99,4 +99,28 @@ module DelFix
 		CanSpawn		=	false,
 		WorldStaticModel	=	Tsarcraft.TCTape4,
 	}
+
+	/* Mixtape: four songs in one track, the list is in the tooltip. */
+	sound CassetteMirZombi
+	{
+		category = True Music,
+		master = Ambient,
+		clip
+		{
+			file = media/sound/DelFixMusic/MirZombi.ogg,
+			distanceMax = 85,
+		}
+	}
+
+	item CassetteMirZombi
+	{
+		ItemType		=	base:normal,
+		DisplayName		=	Cassette: Zombie World,
+		DisplayCategory	=	Entertainment,
+		Weight			=	0.02,
+		Icon			=	TCTape5,
+		CanSpawn		=	false,
+		WorldStaticModel	=	Tsarcraft.TCTape5,
+		Tooltip			=	Tooltip_item_DelFixMirZombi,
+	}
 }

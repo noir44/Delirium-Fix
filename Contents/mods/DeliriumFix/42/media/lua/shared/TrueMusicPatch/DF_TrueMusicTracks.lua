@@ -5,3 +5,5 @@ if GlobalMusic == nil then GlobalMusic = {} end
 
 GlobalMusic["CassetteKukhariZSokyroyu"] = "tsarcraft_music_01_62"
 GlobalMusic["CassetteIpkees"] = "tsarcraft_music_01_62"
+GlobalMusic["CassetteNezlamnyiPunktV1"] = "tsarcraft_music_01_62"
+GlobalMusic["CassetteNezlamnyiPunktV2"] = "tsarcraft_music_01_62"

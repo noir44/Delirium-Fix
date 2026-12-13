@@ -77,6 +77,7 @@ changed; icons and the world model are the jukebox mod's own.
 
 - `Kukhari z sokyroiu` — `DelFix.CassetteKukhariZSokyroyu`.
 - `Ipkees` — `DelFix.CassetteIpkees`.
+- `Nezlamnyi punkt v1` / `v2` — `DelFix.CassetteNezlamnyiPunktV1`, `DelFix.CassetteNezlamnyiPunktV2`.
 - Not spawned in the world, given by admins.
 - Adding a song: `.ogg` in `media/sound/DelFixMusic/`, a `sound` and an `item`
   with the same name in `scripts/DF_TrueMusic.txt`, a `GlobalMusic` line in

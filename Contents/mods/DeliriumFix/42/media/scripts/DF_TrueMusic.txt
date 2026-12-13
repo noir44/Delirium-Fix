@@ -55,4 +55,48 @@ module DelFix
 		CanSpawn		=	false,
 		WorldStaticModel	=	Tsarcraft.TCTape2,
 	}
+
+	sound CassetteNezlamnyiPunktV1
+	{
+		category = True Music,
+		master = Ambient,
+		clip
+		{
+			file = media/sound/DelFixMusic/NezlamnyiPunktV1.ogg,
+			distanceMax = 85,
+		}
+	}
+
+	item CassetteNezlamnyiPunktV1
+	{
+		ItemType		=	base:normal,
+		DisplayName		=	Cassette: Nezlamnyi punkt v1,
+		DisplayCategory	=	Entertainment,
+		Weight			=	0.02,
+		Icon			=	TCTape3,
+		CanSpawn		=	false,
+		WorldStaticModel	=	Tsarcraft.TCTape3,
+	}
+
+	sound CassetteNezlamnyiPunktV2
+	{
+		category = True Music,
+		master = Ambient,
+		clip
+		{
+			file = media/sound/DelFixMusic/NezlamnyiPunktV2.ogg,
+			distanceMax = 85,
+		}
+	}
+
+	item CassetteNezlamnyiPunktV2
+	{
+		ItemType		=	base:normal,
+		DisplayName		=	Cassette: Nezlamnyi punkt v2,
+		DisplayCategory	=	Entertainment,
+		Weight			=	0.02,
+		Icon			=	TCTape4,
+		CanSpawn		=	false,
+		WorldStaticModel	=	Tsarcraft.TCTape4,
+	}
 }

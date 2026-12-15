@@ -1,7 +1,10 @@
 {
     "DelFix.CassetteKukhariZSokyroyu": "Кассета: Кухарі з сокирою",
     "DelFix.CassetteIpkees": "Кассета: Ipkees",
-    "DelFix.CassetteNezlamnyiPunktV1": "Кассета: Незламний пункт v1",
-    "DelFix.CassetteNezlamnyiPunktV2": "Кассета: Незламний пункт v2",
-    "DelFix.CassetteMirZombi": "Кассета: Мир зомби"
+    "DelFix.CassetteNezlamnyiPunktV1": "Кассета: Незламний пункт",
+    "DelFix.CassetteNezlamnyiPunktV2": "Кассета: Незламний пункт (Remix)",
+    "DelFix.CassetteMirZombi": "Кассета: Мир зомби",
+    "DelFix.CassetteMertviVzheIdut": "Кассета: Мертві вже ідуть",
+    "DelFix.CassetteOiTsvyntar": "Кассета: Ой, цвинтар, цвинтар",
+    "DelFix.CassetteOiTsvyntarRemix": "Кассета: Ой, цвинтар, цвинтар (Remix)"
 }

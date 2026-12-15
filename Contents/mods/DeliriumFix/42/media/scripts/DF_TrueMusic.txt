@@ -70,7 +70,7 @@ module DelFix
 	item CassetteNezlamnyiPunktV1
 	{
 		ItemType		=	base:normal,
-		DisplayName		=	Cassette: Nezlamnyi punkt v1,
+		DisplayName		=	Cassette: Nezlamnyi punkt,
 		DisplayCategory	=	Entertainment,
 		Weight			=	0.02,
 		Icon			=	TCTape3,
@@ -92,7 +92,7 @@ module DelFix
 	item CassetteNezlamnyiPunktV2
 	{
 		ItemType		=	base:normal,
-		DisplayName		=	Cassette: Nezlamnyi punkt v2,
+		DisplayName		=	Cassette: Nezlamnyi punkt (Remix),
 		DisplayCategory	=	Entertainment,
 		Weight			=	0.02,
 		Icon			=	TCTape4,
@@ -100,7 +100,73 @@ module DelFix
 		WorldStaticModel	=	Tsarcraft.TCTape4,
 	}
 
-	/* Mixtape: four songs in one track, the list is in the tooltip. */
+	sound CassetteMertviVzheIdut
+	{
+		category = True Music,
+		master = Ambient,
+		clip
+		{
+			file = media/sound/DelFixMusic/MertviVzheIdut.ogg,
+			distanceMax = 85,
+		}
+	}
+
+	item CassetteMertviVzheIdut
+	{
+		ItemType		=	base:normal,
+		DisplayName		=	Cassette: Mertvi vzhe idut,
+		DisplayCategory	=	Entertainment,
+		Weight			=	0.02,
+		Icon			=	TCTape6,
+		CanSpawn		=	false,
+		WorldStaticModel	=	Tsarcraft.TCTape6,
+	}
+
+	sound CassetteOiTsvyntar
+	{
+		category = True Music,
+		master = Ambient,
+		clip
+		{
+			file = media/sound/DelFixMusic/OiTsvyntar.ogg,
+			distanceMax = 85,
+		}
+	}
+
+	item CassetteOiTsvyntar
+	{
+		ItemType		=	base:normal,
+		DisplayName		=	Cassette: Oi tsvyntar tsvyntar,
+		DisplayCategory	=	Entertainment,
+		Weight			=	0.02,
+		Icon			=	TCTape7,
+		CanSpawn		=	false,
+		WorldStaticModel	=	Tsarcraft.TCTape7,
+	}
+
+	sound CassetteOiTsvyntarRemix
+	{
+		category = True Music,
+		master = Ambient,
+		clip
+		{
+			file = media/sound/DelFixMusic/OiTsvyntarRemix.ogg,
+			distanceMax = 85,
+		}
+	}
+
+	item CassetteOiTsvyntarRemix
+	{
+		ItemType		=	base:normal,
+		DisplayName		=	Cassette: Oi tsvyntar tsvyntar (Remix),
+		DisplayCategory	=	Entertainment,
+		Weight			=	0.02,
+		Icon			=	TCTape8,
+		CanSpawn		=	false,
+		WorldStaticModel	=	Tsarcraft.TCTape8,
+	}
+
+	/* Mixtape: five songs in one track, the list is in the tooltip. */
 	sound CassetteMirZombi
 	{
 		category = True Music,

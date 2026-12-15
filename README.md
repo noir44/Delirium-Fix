@@ -130,40 +130,14 @@ learned song in it, hundreds of tables, so the buffer overflowed
 - `lua/shared/CorpsePatch/DF_CorpseModData.lua`, wrappers of
   `ISGrabCorpseAction.new` and `ISDropCorpseIntoContainer.new`/`complete`.
 
-## Vanilla 42.22: reload error with webbing or a chest rig
+## Fridges unplugged by older versions
 
-Reloading or racking a shotgun or a revolver while wearing an item that speeds
-up magazine reloads (ALICE webbing, chest rig) but no ammo strap failed with
-`attempted index: getClothingItemName of non-table: null` in
-`ISReloadWeaponAction.setReloadSpeed`, and the action was cancelled.
-
-- `lua/shared/ReloadPatch/DF_ReloadSpeed.lua` replaces
-  `ISReloadWeaponAction.setReloadSpeed` with the vanilla 42.22 logic plus a nil
-  check for the ammo strap and a `HandWeapon` check before
-  `getMagazineType()` (the item in hand can be a magazine). Reload speed
-  bonuses are unchanged.
-- Same idea as *Reload Those Weapons Again* by Marz (Workshop 3837229266,
-  `ReloadBackAgain`); do not enable both, either one is enough.
-
-## Unplugging fridges and freezers
-
-Open a fridge or freezer: two buttons under the container in the loot window,
-like the stove's. **Turn off** / **Turn on** - an unplugged one draws no
-generator fuel or grid power and keeps nothing cold; the loot panel shows it
-as *Fridge (Unplugged)*. **Auto-off: on/off** - switches it off whenever it is
-empty and back on when something is put in. No right-click menu entries.
-
-- The plug state is the container type: `fridge` <-> `fridgeoff`,
-  `freezer` <-> `freezeroff`. It is saved with the world. `IsFridge` is cleared
-  on vanilla fridge tiles at boot, otherwise a `fridgeoff` would still cool.
-- In MP the server decides: the player must be within 3 tiles and allowed to
-  loot in the safehouse. Multi-tile units toggle as a whole.
-- Glass-door display coolers also lose their light and glow while unplugged.
-- **Before removing Delirium Fix, plug everything back in**: without it an
-  unplugged fridge stays a dead container forever.
-- Same idea as *Nick's Turn Off Fridges* by Nick (Workshop 3778868211,
-  `NicksTurnOffFridges`), rewritten; do not enable both. Files:
-  `lua/*/FridgePatch/`.
+Unplugging fridges and the 42.22 webbing/chest rig reload fix were removed:
+vanilla 42.23 has both. Older versions stored "unplugged" as the container type
+`fridgeoff`/`freezeroff`; `lua/shared/FridgePatch/DF_FridgeMigrate.lua` turns
+such a fridge back into a normal one, unplugged the vanilla way, when its
+square loads (log: `[DelFix] fridge converted ...`). Auto-off has no vanilla
+counterpart and is gone.
 
 ## Milk (formerly Delirium Milk)
 

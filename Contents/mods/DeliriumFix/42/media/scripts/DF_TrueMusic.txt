@@ -26,7 +26,7 @@ module DelFix
 	item CassetteKukhariZSokyroyu
 	{
 		ItemType		=	base:normal,
-		DisplayName		=	Cassette: Kukhari z sokyroiu,
+		DisplayName		=	Cassette: 1. Kukhari z sokyroiu,
 		DisplayCategory	=	Entertainment,
 		Weight			=	0.02,
 		Icon			=	TCTape1,
@@ -48,7 +48,7 @@ module DelFix
 	item CassetteIpkees
 	{
 		ItemType		=	base:normal,
-		DisplayName		=	Cassette: Ipkees,
+		DisplayName		=	Cassette: 2. Smert na dorozi,
 		DisplayCategory	=	Entertainment,
 		Weight			=	0.02,
 		Icon			=	TCTape2,
@@ -70,7 +70,7 @@ module DelFix
 	item CassetteNezlamnyiPunktV1
 	{
 		ItemType		=	base:normal,
-		DisplayName		=	Cassette: Nezlamnyi punkt,
+		DisplayName		=	Cassette: 3. Nezlamnyi punkt,
 		DisplayCategory	=	Entertainment,
 		Weight			=	0.02,
 		Icon			=	TCTape3,
@@ -92,7 +92,7 @@ module DelFix
 	item CassetteNezlamnyiPunktV2
 	{
 		ItemType		=	base:normal,
-		DisplayName		=	Cassette: Nezlamnyi punkt (Remix),
+		DisplayName		=	Cassette: 3. Nezlamnyi punkt (Remix),
 		DisplayCategory	=	Entertainment,
 		Weight			=	0.02,
 		Icon			=	TCTape4,
@@ -114,7 +114,7 @@ module DelFix
 	item CassetteMertviVzheIdut
 	{
 		ItemType		=	base:normal,
-		DisplayName		=	Cassette: Mertvi vzhe idut,
+		DisplayName		=	Cassette: 5. Mertvi vzhe idut,
 		DisplayCategory	=	Entertainment,
 		Weight			=	0.02,
 		Icon			=	TCTape6,
@@ -136,7 +136,7 @@ module DelFix
 	item CassetteOiTsvyntar
 	{
 		ItemType		=	base:normal,
-		DisplayName		=	Cassette: Oi tsvyntar tsvyntar,
+		DisplayName		=	Cassette: 4. Oi tsvyntar tsvyntar,
 		DisplayCategory	=	Entertainment,
 		Weight			=	0.02,
 		Icon			=	TCTape7,
@@ -158,7 +158,7 @@ module DelFix
 	item CassetteOiTsvyntarRemix
 	{
 		ItemType		=	base:normal,
-		DisplayName		=	Cassette: Oi tsvyntar tsvyntar (Remix),
+		DisplayName		=	Cassette: 4. Oi tsvyntar tsvyntar (Remix),
 		DisplayCategory	=	Entertainment,
 		Weight			=	0.02,
 		Icon			=	TCTape8,
@@ -166,7 +166,73 @@ module DelFix
 		WorldStaticModel	=	Tsarcraft.TCTape8,
 	}
 
-	/* Mixtape: five songs in one track, the list is in the tooltip. */
+	sound CassetteSvitPopelu
+	{
+		category = True Music,
+		master = Ambient,
+		clip
+		{
+			file = media/sound/DelFixMusic/SvitPopelu.ogg,
+			distanceMax = 85,
+		}
+	}
+
+	item CassetteSvitPopelu
+	{
+		ItemType		=	base:normal,
+		DisplayName		=	Cassette: 6. Svit popelu ch1,
+		DisplayCategory	=	Entertainment,
+		Weight			=	0.02,
+		Icon			=	TCTape9,
+		CanSpawn		=	false,
+		WorldStaticModel	=	Tsarcraft.TCTape9,
+	}
+
+	sound CassetteTsinaKrovi
+	{
+		category = True Music,
+		master = Ambient,
+		clip
+		{
+			file = media/sound/DelFixMusic/TsinaKrovi.ogg,
+			distanceMax = 85,
+		}
+	}
+
+	item CassetteTsinaKrovi
+	{
+		ItemType		=	base:normal,
+		DisplayName		=	Cassette: 7. Tsina krovi ch2,
+		DisplayCategory	=	Entertainment,
+		Weight			=	0.02,
+		Icon			=	TCTape10,
+		CanSpawn		=	false,
+		WorldStaticModel	=	Tsarcraft.TCTape10,
+	}
+
+	sound CassetteOstanniaZyma
+	{
+		category = True Music,
+		master = Ambient,
+		clip
+		{
+			file = media/sound/DelFixMusic/OstanniaZyma.ogg,
+			distanceMax = 85,
+		}
+	}
+
+	item CassetteOstanniaZyma
+	{
+		ItemType		=	base:normal,
+		DisplayName		=	Cassette: 8. Ostannia zyma ch3,
+		DisplayCategory	=	Entertainment,
+		Weight			=	0.02,
+		Icon			=	TCTape11,
+		CanSpawn		=	false,
+		WorldStaticModel	=	Tsarcraft.TCTape11,
+	}
+
+	/* Mixtape: eight songs in one track, the list is in the tooltip. */
 	sound CassetteMirZombi
 	{
 		category = True Music,
@@ -181,7 +247,7 @@ module DelFix
 	item CassetteMirZombi
 	{
 		ItemType		=	base:normal,
-		DisplayName		=	Cassette: Zombie World,
+		DisplayName		=	Cassette: Mertvyi svit,
 		DisplayCategory	=	Entertainment,
 		Weight			=	0.02,
 		Icon			=	TCTape5,

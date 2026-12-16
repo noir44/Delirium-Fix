@@ -1,10 +1,13 @@
 {
-    "DelFix.CassetteKukhariZSokyroyu": "Кассета: Кухарі з сокирою",
-    "DelFix.CassetteIpkees": "Кассета: Ipkees",
-    "DelFix.CassetteNezlamnyiPunktV1": "Кассета: Незламний пункт",
-    "DelFix.CassetteNezlamnyiPunktV2": "Кассета: Незламний пункт (Remix)",
-    "DelFix.CassetteMirZombi": "Кассета: Мир зомби",
-    "DelFix.CassetteMertviVzheIdut": "Кассета: Мертві вже ідуть",
-    "DelFix.CassetteOiTsvyntar": "Кассета: Ой, цвинтар, цвинтар",
-    "DelFix.CassetteOiTsvyntarRemix": "Кассета: Ой, цвинтар, цвинтар (Remix)"
+    "DelFix.CassetteKukhariZSokyroyu": "Кассета: 1. Кухарі з сокирою",
+    "DelFix.CassetteIpkees": "Кассета: 2. Смерть на дорозі",
+    "DelFix.CassetteNezlamnyiPunktV1": "Кассета: 3. Незламний пункт",
+    "DelFix.CassetteNezlamnyiPunktV2": "Кассета: 3. Незламний пункт (Remix)",
+    "DelFix.CassetteMirZombi": "Кассета: Мертвий світ",
+    "DelFix.CassetteMertviVzheIdut": "Кассета: 5. Мертві вже ідуть",
+    "DelFix.CassetteOiTsvyntar": "Кассета: 4. Ой, цвинтар, цвинтар",
+    "DelFix.CassetteOiTsvyntarRemix": "Кассета: 4. Ой, цвинтар, цвинтар (Remix)",
+    "DelFix.CassetteSvitPopelu": "Кассета: 6. Світ попелу ч1",
+    "DelFix.CassetteTsinaKrovi": "Кассета: 7. Ціна крові ч2",
+    "DelFix.CassetteOstanniaZyma": "Кассета: 8. Остання зима ч3"
 }

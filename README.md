@@ -75,13 +75,18 @@ gardens rot while their owners are offline.
 Own songs on cassettes for the jukebox. Nothing of True Music is copied or
 changed; icons and the world model are the jukebox mod's own.
 
-- `Kukhari z sokyroiu` — `DelFix.CassetteKukhariZSokyroyu`.
-- `Ipkees` — `DelFix.CassetteIpkees`.
-- `Nezlamnyi punkt` / `(Remix)` — `DelFix.CassetteNezlamnyiPunktV1`, `DelFix.CassetteNezlamnyiPunktV2`.
-- `Mertvi vzhe idut` — `DelFix.CassetteMertviVzheIdut`.
-- `Oi tsvyntar tsvyntar` / `(Remix)` — `DelFix.CassetteOiTsvyntar`, `DelFix.CassetteOiTsvyntarRemix`.
-- `Zombie World` (RU «Мир зомби») — `DelFix.CassetteMirZombi`: the five songs above
-  without the remixes in one 16-minute track; the song list is in the item tooltip
+- `1. Kukhari z sokyroiu` — `DelFix.CassetteKukhariZSokyroyu`.
+- `2. Smert na dorozi` — `DelFix.CassetteIpkees`.
+- `3. Nezlamnyi punkt` — `DelFix.CassetteNezlamnyiPunktV1`.
+- `3. Nezlamnyi punkt (Remix)` — `DelFix.CassetteNezlamnyiPunktV2`.
+- `4. Oi tsvyntar tsvyntar` — `DelFix.CassetteOiTsvyntar`.
+- `4. Oi tsvyntar tsvyntar (Remix)` — `DelFix.CassetteOiTsvyntarRemix`.
+- `5. Mertvi vzhe idut` — `DelFix.CassetteMertviVzheIdut`.
+- `6. Svit popelu ch1` — `DelFix.CassetteSvitPopelu`.
+- `7. Tsina krovi ch2` — `DelFix.CassetteTsinaKrovi`.
+- `8. Ostannia zyma ch3` — `DelFix.CassetteOstanniaZyma`.
+- `Mertvyi svit` (RU/UA «Мертвий світ») — `DelFix.CassetteMirZombi`: the eight songs
+  without the remixes in one 29-minute track; the song list is in the item tooltip
   (`Tooltip.json`, EN, RU, UA).
 - Not spawned in the world, given by admins.
 - Adding a song: `.ogg` in `media/sound/DelFixMusic/`, a `sound` and an `item`

@@ -1,10 +1,13 @@
 {
-    "DelFix.CassetteKukhariZSokyroyu": "Cassette: Kukhari z sokyroiu",
-    "DelFix.CassetteIpkees": "Cassette: Ipkees",
-    "DelFix.CassetteNezlamnyiPunktV1": "Cassette: Nezlamnyi punkt",
-    "DelFix.CassetteNezlamnyiPunktV2": "Cassette: Nezlamnyi punkt (Remix)",
-    "DelFix.CassetteMirZombi": "Cassette: Zombie World",
-    "DelFix.CassetteMertviVzheIdut": "Cassette: Mertvi vzhe idut",
-    "DelFix.CassetteOiTsvyntar": "Cassette: Oi tsvyntar tsvyntar",
-    "DelFix.CassetteOiTsvyntarRemix": "Cassette: Oi tsvyntar tsvyntar (Remix)"
+    "DelFix.CassetteKukhariZSokyroyu": "Cassette: 1. Kukhari z sokyroiu",
+    "DelFix.CassetteIpkees": "Cassette: 2. Smert na dorozi",
+    "DelFix.CassetteNezlamnyiPunktV1": "Cassette: 3. Nezlamnyi punkt",
+    "DelFix.CassetteNezlamnyiPunktV2": "Cassette: 3. Nezlamnyi punkt (Remix)",
+    "DelFix.CassetteMirZombi": "Cassette: Mertvyi svit",
+    "DelFix.CassetteMertviVzheIdut": "Cassette: 5. Mertvi vzhe idut",
+    "DelFix.CassetteOiTsvyntar": "Cassette: 4. Oi tsvyntar tsvyntar",
+    "DelFix.CassetteOiTsvyntarRemix": "Cassette: 4. Oi tsvyntar tsvyntar (Remix)",
+    "DelFix.CassetteSvitPopelu": "Cassette: 6. Svit popelu ch1",
+    "DelFix.CassetteTsinaKrovi": "Cassette: 7. Tsina krovi ch2",
+    "DelFix.CassetteOstanniaZyma": "Cassette: 8. Ostannia zyma ch3"
 }

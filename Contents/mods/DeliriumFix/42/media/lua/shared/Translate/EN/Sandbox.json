@@ -15,7 +15,5 @@
 	"Sandbox_DelMilk_FreezerPercent": "Milk: ageing in a powered freezer, percent of normal",
 	"Sandbox_DelMilk_FreezerPercent_tooltip": "5 means milk keeps twenty times longer in a working freezer. 0 stops ageing there.",
 	"Sandbox_DelMilk_ScanRadius": "Milk: check radius around players, tiles",
-	"Sandbox_DelMilk_ScanRadius_tooltip": "Milk is checked in loaded squares this far from each online player, on their floor and one up and down, a full round every 30 game minutes. Ageing is counted from timestamps, so milk left far away turns sour as soon as someone comes back.",
-	"Sandbox_DelFix_LoadProfiler": "Load profiler (temporary, server log)",
-	"Sandbox_DelFix_LoadProfiler_tooltip": "On: the server times every handler that runs when map squares load (LoadGridsquare, MapObjects) and once a minute writes the totals to its log as [DelFix][LoadProf] lines. Off: costs nothing. Takes effect after a server restart."
+	"Sandbox_DelMilk_ScanRadius_tooltip": "Milk is checked in loaded squares this far from each online player, on their floor and one up and down, a full round every 30 game minutes. Ageing is counted from timestamps, so milk left far away turns sour as soon as someone comes back."
 }

@@ -85,12 +85,3 @@ option DelMilk.ScanRadius
 	page = DelFix,
 	translation = DelMilk_ScanRadius,
 }
-
-option DelFix.LoadProfiler
-{
-	type = boolean,
-	default = false,
-
-	page = DelFix,
-	translation = DelFix_LoadProfiler,
-}

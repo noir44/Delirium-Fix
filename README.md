@@ -85,8 +85,10 @@ changed; icons and the world model are the jukebox mod's own.
 - `6. Svit popelu ch1` — `DelFix.CassetteSvitPopelu`.
 - `7. Tsina krovi ch2` — `DelFix.CassetteTsinaKrovi`.
 - `8. Ostannia zyma ch3` — `DelFix.CassetteOstanniaZyma`.
-- `Mertvyi svit` (RU/UA «Мертвий світ») — `DelFix.CassetteMirZombi`: the eight songs
-  without the remixes in one 29-minute track; the song list is in the item tooltip
+- `10. Revolitsioner` — `DelFix.CassetteRevolutsioner`.
+- `11. Vidpovid mera` — `DelFix.CassetteVidpovidMera`.
+- `Mertvyi svit` (RU/UA «Мертвий світ») — `DelFix.CassetteMirZombi`: the ten songs
+  without the remixes in one 39-minute track; the song list is in the item tooltip
   (`Tooltip.json`, EN, RU, UA).
 - Not spawned in the world, given by admins.
 - Adding a song: `.ogg` in `media/sound/DelFixMusic/`, a `sound` and an `item`

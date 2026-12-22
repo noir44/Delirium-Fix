@@ -232,7 +232,52 @@ module DelFix
 		WorldStaticModel	=	Tsarcraft.TCTape11,
 	}
 
-	/* Mixtape: eight songs in one track, the list is in the tooltip. */
+	sound CassetteRevolutsioner
+	{
+		category = True Music,
+		master = Ambient,
+		clip
+		{
+			file = media/sound/DelFixMusic/Revolutsioner.ogg,
+			distanceMax = 85,
+		}
+	}
+
+	item CassetteRevolutsioner
+	{
+		ItemType		=	base:normal,
+		DisplayName		=	Cassette: 10. Revolitsioner,
+		DisplayCategory	=	Entertainment,
+		Weight			=	0.02,
+		Icon			=	TCTape12,
+		CanSpawn		=	false,
+		WorldStaticModel	=	Tsarcraft.TCTape12,
+	}
+
+	/* The jukebox has only TCTape1..12: this one reuses the icon of song 1. */
+	sound CassetteVidpovidMera
+	{
+		category = True Music,
+		master = Ambient,
+		clip
+		{
+			file = media/sound/DelFixMusic/VidpovidMera.ogg,
+			distanceMax = 85,
+		}
+	}
+
+	item CassetteVidpovidMera
+	{
+		ItemType		=	base:normal,
+		DisplayName		=	Cassette: 11. Vidpovid mera,
+		DisplayCategory	=	Entertainment,
+		Weight			=	0.02,
+		Icon			=	TCTape1,
+		CanSpawn		=	false,
+		WorldStaticModel	=	Tsarcraft.TCTape1,
+	}
+
+	/* Mixtape: ten songs in one track, the list is in the tooltip. */
 	sound CassetteMirZombi
 	{
 		category = True Music,

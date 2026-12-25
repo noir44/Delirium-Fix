@@ -21,16 +21,32 @@ local UI_BORDER_SPACING = 10
 -- The LCD font has only ASCII (client/ISUI/ISLcdBar.lua, other characters
 -- show as blanks; vanilla RU strings for it are typed in Latin look-alikes).
 -- Cyrillic names (our own cassettes) are transliterated. Kahlua strings are
--- Java strings, sub(i, i) is one character.
-local TRANSLIT = {
-    ["а"] = "a", ["б"] = "b", ["в"] = "v", ["г"] = "g", ["ґ"] = "g", ["д"] = "d",
-    ["е"] = "e", ["ё"] = "e", ["є"] = "ye", ["ж"] = "zh", ["з"] = "z", ["и"] = "i",
-    ["і"] = "i", ["ї"] = "yi", ["й"] = "y", ["к"] = "k", ["л"] = "l", ["м"] = "m",
-    ["н"] = "n", ["о"] = "o", ["п"] = "p", ["р"] = "r", ["с"] = "s", ["т"] = "t",
-    ["у"] = "u", ["ф"] = "f", ["х"] = "kh", ["ц"] = "ts", ["ч"] = "ch", ["ш"] = "sh",
-    ["щ"] = "shch", ["ъ"] = "", ["ы"] = "y", ["ь"] = "", ["э"] = "e", ["ю"] = "yu",
-    ["я"] = "ya", ["«"] = "\"", ["»"] = "\"", ["—"] = "-", ["–"] = "-",
-}
+-- Java strings, sub(i, i) is one character. The keys are built from character
+-- codes: a Cyrillic literal in a .lua file loses its high byte in the Kahlua
+-- lexer ("а" becomes "0"), so a literal-keyed table rewrote digits and ":".
+local TRANSLIT = {}
+do
+    -- U+0430..U+044F (1072..1103), а..я
+    local ru = { "a", "b", "v", "g", "d", "e", "zh", "z", "i", "y", "k", "l", "m", "n", "o", "p",
+        "r", "s", "t", "u", "f", "kh", "ts", "ch", "sh", "shch", "", "y", "", "e", "yu", "ya" }
+    for i, lat in ipairs(ru) do
+        TRANSLIT[string.char(1071 + i)] = lat
+    end
+    local extra = {
+        [1105] = "e",  -- ё
+        [1108] = "ye", -- є
+        [1110] = "i",  -- і
+        [1111] = "yi", -- ї
+        [1169] = "g",  -- ґ
+        [171] = "\"",  -- «
+        [187] = "\"",  -- »
+        [8212] = "-", -- em dash
+        [8211] = "-", -- en dash
+    }
+    for code, lat in pairs(extra) do
+        TRANSLIT[string.char(code)] = lat
+    end
+end
 
 local function lcdText(s)
     local out = {}
